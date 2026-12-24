@@ -1,0 +1,3129 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-05-27T23:58:24Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/9109699",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Akyurt Devlet Hastanesi",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0880205,
+          40.128605
+        ]
+      },
+      "id": "relation/9109699"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/12268479",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Fizik Tedavi ve Rehabilitasyon Hastanesi",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8226394,
+          39.964659
+        ]
+      },
+      "id": "relation/12268479"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/14986313",
+        "addr:city": "Çubuk/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Halil Şıvgın Çubuk Devlet Hastanesi",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0329568,
+          40.230384
+        ]
+      },
+      "id": "relation/14986313"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/15047675",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Kahramankazan Devlet Hastanesi",
+        "not:operator:wikidata": "Q4294365",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6777457,
+          40.195468
+        ]
+      },
+      "id": "relation/15047675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/18242611",
+        "addr:city": "Ankara",
+        "addr:district": "Haymana",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Haymana Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5117915,
+          39.4341726
+        ]
+      },
+      "id": "relation/18242611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/18892837",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "level": "6;3;1",
+        "name": "Mamak Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9547815,
+          39.9142411
+        ]
+      },
+      "id": "relation/18892837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/18995932",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesi",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8272016,
+          39.7898704
+        ]
+      },
+      "id": "relation/18995932"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/51662893",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Başkent Üniversitesi Hastanesi Psiko-Sosyal Rehabilitasyon Merkezi",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6041772,
+          39.8610687
+        ]
+      },
+      "id": "way/51662893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/56697022",
+        "addr:city": "Ankara",
+        "addr:district": "Mamak",
+        "addr:housenumber": "No:1/4",
+        "addr:neighbourhood": "Balkiraz Mahallesi",
+        "addr:postcode": "06620",
+        "addr:street": "Tıp Fakültesi Caddesi",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Üniversitesi Tıp Fakültesi Cebeci Hastanesi",
+        "operator": "Ankara Üniversitesi",
+        "source": "mapbox",
+        "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8836893,
+          39.9333314
+        ]
+      },
+      "id": "way/56697022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/62673820",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Başkent Üniversitesi Hastanesi",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8319519,
+          39.9254075
+        ]
+      },
+      "id": "node/62673820"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/67522907",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "4",
+        "addr:neighbourhood": "Kavaklıdere Mahallesi",
+        "addr:postcode": "06680",
+        "addr:street": "Büklüm Caddesi",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "4",
+        "building:levels:underground": "6",
+        "healthcare": "hospital",
+        "name": "Lokman Ekim Akay Hastanesi",
+        "operator": "Lokman Hekim Sağlık Grubu",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8577472,
+          39.9125684
+        ]
+      },
+      "id": "way/67522907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/75319365",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel Çankaya Hastanesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8633166,
+          39.9047963
+        ]
+      },
+      "id": "node/75319365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/217542916",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Ulus Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8530502,
+          39.9538484
+        ]
+      },
+      "id": "way/217542916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/222270145",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Özel Ata Grup Tıp Merkezi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6889154,
+          39.8732775
+        ]
+      },
+      "id": "way/222270145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/225661426",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Kudret International Hospital",
+        "name:en": "Kudret International Hospital",
+        "name:tr": "Kudret International Hospital",
+        "source": "Bing",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8450942,
+          39.9298714
+        ]
+      },
+      "id": "way/225661426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/225730980",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "28",
+        "addr:neighbourhood": "Kavaklıdere Mahallesi",
+        "addr:postcode": "06680",
+        "addr:street": "Tunus Caddesi",
+        "amenity": "hospital",
+        "building": "yes",
+        "check_date": "2026-02-26",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Dünya Göz Hastanesi",
+        "website": "https://www.dunyagoz.com/tr/merkezlerimiz/yurt-ici/ankara-tunus/genel-tanitim",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8569099,
+          39.9104521
+        ]
+      },
+      "id": "way/225730980"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/225734170",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Madalyon Psikiyatri Merkezi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8592906,
+          39.9035953
+        ]
+      },
+      "id": "way/225734170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226093076",
+        "addr:city": "Sincan/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Lokman Hekim Üniversitesi Ankara Hastanesi",
+        "operator": "Lokman Hekim Üniversitesi",
+        "operator:type": "university",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5833425,
+          39.956418
+        ]
+      },
+      "id": "way/226093076"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226285429",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Turgut Özal Üniversitesi Tıp Fakültesi Hastanesi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8472606,
+          39.8877677
+        ]
+      },
+      "id": "way/226285429"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/227701865",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Deva Tıp Merkezi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8222229,
+          39.980181
+        ]
+      },
+      "id": "way/227701865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/228356153",
+        "addr:city": "Çankaya",
+        "addr:country": "TR",
+        "addr:province": "Ankara",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel ECM Köroğlu Plastik Estetik ve Rekonstrüktif Cerrahi Merkezi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8702759,
+          39.8926412
+        ]
+      },
+      "id": "way/228356153"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/228356193",
+        "addr:city": "Çankaya",
+        "addr:country": "TR",
+        "addr:province": "Ankara",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Lösev Losante Hastanesi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.874456,
+          39.8962854
+        ]
+      },
+      "id": "way/228356193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/228548621",
+        "addr:city": "Çankaya/Ankara",
+        "addr:country": "TR",
+        "addr:province": "Ankara",
+        "addr:street": "Kaptanpaşa Sokak",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "4",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Satıroğlu Nar Hastanesi",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8774351,
+          39.896919
+        ]
+      },
+      "id": "way/228548621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/232383000",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Dr. Abdurrahman Yurtaslan Onkoloji Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7779055,
+          39.9687691
+        ]
+      },
+      "id": "way/232383000"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/247208522",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel Biltaş Böbrek Taşı Kırma Merkezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8598732,
+          39.9093866
+        ]
+      },
+      "id": "node/247208522"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/257588551",
+        "addr:city": "Polatlı",
+        "addr:housename": "Polatlı Duatepe SSK Hastanesi",
+        "addr:postcode": "06900",
+        "addr:street": "Hasan Polatkan Caddesi",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Polatlı Duatepe SSK Hastanesi",
+        "phone": "+90 312 624 20 30",
+        "website": "http://www.polatlidevlethastanesi.gov.tr",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1428649,
+          39.5616294
+        ]
+      },
+      "id": "way/257588551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/280239178",
+        "addr:city": "Ankara",
+        "addr:district": "Yenimahalle",
+        "addr:housenumber": "2",
+        "addr:street": "Silahtar Caddesi",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "helipad": "no",
+        "name": "Ankara Gazi Mustafa Kemal Mesleki ve Çevresel Hastalıklar Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 212 66 66",
+        "website": "https://gazimeslekdh.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8240136,
+          39.9450353
+        ]
+      },
+      "id": "way/280239178"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/309895232",
+        "amenity": "hospital",
+        "name": "Doktor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1163283,
+          40.0608258
+        ]
+      },
+      "id": "node/309895232"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/309895235",
+        "amenity": "hospital",
+        "name": "Fizik Tedavi Merkezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.116534,
+          40.0608996
+        ]
+      },
+      "id": "node/309895235"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/310402871",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Güzeltepe Semt Polikliniği"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.847987,
+          39.8863381
+        ]
+      },
+      "id": "node/310402871"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/312779099",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel Denge İç Hastalıkları Merkezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8664682,
+          39.9043285
+        ]
+      },
+      "id": "node/312779099"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/312788094",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Semt Polikliniği"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8796874,
+          39.8932607
+        ]
+      },
+      "id": "node/312788094"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/313433603",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Yaşam Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8717938,
+          39.882833
+        ]
+      },
+      "id": "way/313433603"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/316524218",
+        "addr:city": "Ankara",
+        "addr:district": "Yenimahalle",
+        "addr:housenumber": "4",
+        "addr:neighbourhood": "Yeni Batı",
+        "addr:street": "2365. Sokak",
+        "alt_name": "Ankara Yıldırım Beyazıt Üniversitesi Yenimahalle Eğitim ve Araştırma Hastanesi",
+        "amenity": "hospital",
+        "contact:facebook": "https://www.facebook.com/YenimahalleEAH",
+        "contact:instagram": "https://www.instagram.com/YenimahalleEAH",
+        "contact:twitter": "https://twitter.com/YenimahalleEAH",
+        "contact:youtube": "https://www.youtube.com/@YenimahalleEAH",
+        "description": "Telefon Rehberi: https://yenimahalleeah.saglik.gov.tr/TR-588256/telefon-rehberi.html",
+        "email": "ymahalleeah.iletisim@saglik.gov.tr",
+        "emergency": "yes",
+        "fax": "+90 312 587 37 75",
+        "healthcare": "hospital",
+        "name": "Yenimahalle Eğitim ve Araştırma Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 587 20 00",
+        "website": "https://yenimahalleeah.saglik.gov.tr/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6946613,
+          39.9703698
+        ]
+      },
+      "id": "way/316524218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/324059873",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology",
+        "name": "Zübeyde Hanım Doğum ve Kadın Hastalıkları Hastanesi",
+        "operator": "Türkiye Cumhuriyeti Sağlık Bakanlığı",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8396733,
+          39.9643983
+        ]
+      },
+      "id": "way/324059873"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/355421337",
+        "addr:city": "Ankara",
+        "addr:district": "Nallıhan",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Nallıhan Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:wikidata": "Q4294365",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3379599,
+          40.1940928
+        ]
+      },
+      "id": "way/355421337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/360595930",
+        "addr:city": "Keçiören/Ankara",
+        "addr:street": "Sanatoryum Caddesi",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pulmonology",
+        "name": "Atatürk Göğüs Hastalıkları ve Cerrahi Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.854332,
+          40.0016941
+        ]
+      },
+      "id": "way/360595930"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/360597260",
+        "addr:city": "Keçiören/Ankara",
+        "addr:street": "380. Cadde",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Keçiören Eğitim ve Araştırma Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8569323,
+          40.0020883
+        ]
+      },
+      "id": "way/360597260"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/360695280",
+        "addr:city": "Polatlı/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Polatlı Devlet Hastanesi",
+        "name:en": "Polatli Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1263588,
+          39.586216
+        ]
+      },
+      "id": "way/360695280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/367421534",
+        "addr:city": "Ankara",
+        "addr:district": "Etimesgut",
+        "addr:housenumber": "5",
+        "addr:neighbourhood": "İstasyon",
+        "addr:street": "Ulubatlı Hasan Caddesi",
+        "alt_name": "Etimesgut Devlet Hastanesi",
+        "amenity": "hospital",
+        "check_date": "2025-09-18",
+        "contact:facebook": "https://www.facebook.com/etimesgutdevlethastanesi",
+        "contact:instagram": "https://www.instagram.com/etimesgutdevlethastanesi/",
+        "contact:twitter": "https://twitter.com/etimesguthast",
+        "email": "etimesgutdh@saglik.gov.tr",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Etimesgut Şehit Sait Ertürk Devlet Hastanesi",
+        "phone": "+90 312 552 55 00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.667066,
+          39.9450932
+        ]
+      },
+      "id": "way/367421534"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/367483723",
+        "addr:city": "Sincan/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Özel Koru Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5874407,
+          39.9651584
+        ]
+      },
+      "id": "way/367483723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/382475113",
+        "amenity": "hospital",
+        "building": "hospital",
+        "check_date": "2025-12-02",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Bayındır Hastanesi",
+        "website": "https://www.bayindirhastanesi.com.tr/hastaneler-ve-servisler-detay/sogutozu-hastanesi-1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8112279,
+          39.9106628
+        ]
+      },
+      "id": "way/382475113"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/387216160",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Liv Hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8566825,
+          39.911912
+        ]
+      },
+      "id": "way/387216160"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/387217824",
+        "addr:city": "Altındağ/Ankara",
+        "addr:housenumber": "89",
+        "addr:postcode": "06340",
+        "addr:street": "Ulucanlar Caddesi",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Eğitim Ve Araştırma Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "website": "https://ankaraeah.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8758314,
+          39.9368769
+        ]
+      },
+      "id": "way/387217824"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/387478850",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Güven Çayyolu Sağlık Kampüsü",
+        "website": "http://www.guvencayyolu.com.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6852028,
+          39.8660218
+        ]
+      },
+      "id": "way/387478850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/388047407",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Düzen Çayyolu Polikliniği",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6853488,
+          39.871819
+        ]
+      },
+      "id": "way/388047407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/392401137",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "FizyoCare Fizik Tedavi ve Rehabilitasyon Merkezi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6846575,
+          39.8710536
+        ]
+      },
+      "id": "way/392401137"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/404081531",
+        "addr:city": "Ankara",
+        "addr:district": "Altındağ",
+        "addr:housenumber": "No:82",
+        "addr:neighbourhood": "Hacettepe Mahallesi",
+        "addr:postcode": "06230",
+        "addr:street": "Talatpaşa Bulvarı",
+        "alt_name": "Ankara Tıp",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Üniversitesi İbni Sina Hastanesi",
+        "operator": "Ankara Üniversitesi",
+        "operator:type": "university",
+        "website": "https://hastane.ankara.edu.tr/iletisim-ve-ulasim-bilgileri/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8589569,
+          39.9321014
+        ]
+      },
+      "id": "way/404081531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/405321396",
+        "addr:city": "Keçiören/Ankara",
+        "addr:street": "Atlılar Sokak",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Ankara Meslek Hastalıkları Hastanesi",
+        "phone": "+90 312 580 8395",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8611095,
+          40.0079039
+        ]
+      },
+      "id": "way/405321396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/405488845",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "TOBB ETÜ Hastanesi",
+        "wikipedia": "tr:TOBB ETÜ Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8059016,
+          39.9132337
+        ]
+      },
+      "id": "way/405488845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/405601395",
+        "addr:city": "Keçiören/Ankara",
+        "addr:housenumber": "22",
+        "addr:street": "Anavatan Caddesi",
+        "amenity": "hospital",
+        "building": "yes",
+        "building:levels": "4",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Uluslararası Hastanesi",
+        "opening_hours": "24/7",
+        "website": "https://uluslararasihastanesi.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8735609,
+          40.002211
+        ]
+      },
+      "id": "way/405601395"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406194563",
+        "addr:city": "Pursaklar/Ankara",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "A LİFE HOSPİTAL",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9063771,
+          40.0429216
+        ]
+      },
+      "id": "way/406194563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406716431",
+        "addr:city": "Kazan/Ankara",
+        "addr:postcode": "06980",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Kazan Devlet Hastanesi Hamdi Eriş Yerleşkesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6799812,
+          40.2028287
+        ]
+      },
+      "id": "way/406716431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406727922",
+        "addr:city": "Etimesgut/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Etimed Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6281642,
+          39.9537624
+        ]
+      },
+      "id": "way/406727922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406776215",
+        "addr:city": "Ankara",
+        "addr:district": "Gölbaşı",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Gölbaşı Hasvak Dev. Hast. Semt Polikinliği",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7985003,
+          39.8016592
+        ]
+      },
+      "id": "way/406776215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406914944",
+        "addr:city": "Mamak/Ankara",
+        "addr:housenumber": "55",
+        "addr:street": "Nato Yolu Cd.",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Veni Vidi Mamak Hastanesi",
+        "phone": "+90 312 389 89 00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9081261,
+          39.9199634
+        ]
+      },
+      "id": "way/406914944"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/406937157",
+        "addr:city": "Mamak/Ankara",
+        "addr:street": "Anadolu Caddesi",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Numune Hastanesi Mamak Semt Polikliniği",
+        "operator": "Ankara Numune Eğt.Arş. Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.911405,
+          39.9284594
+        ]
+      },
+      "id": "way/406937157"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/408535672",
+        "addr:city": "Gölbaşı/Ankara",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medical Park Ankara İncek Hastanesi",
+        "operator": "Medical Park",
+        "operator:type": "private",
+        "operator:wikidata": "Q6073312",
+        "website": "https://www.medicalpark.com.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7292518,
+          39.828945
+        ]
+      },
+      "id": "way/408535672"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/408547280",
+        "addr:city": "Elmadağ/Ankara",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Dr.Hulusi Alataş Elmadağ Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2311924,
+          39.916914
+        ]
+      },
+      "id": "way/408547280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/410224795",
+        "addr:city": "Ankara",
+        "addr:district": "Beypazarı",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Beypazarı İlçe Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 763 07 75",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.9303247,
+          40.1625111
+        ]
+      },
+      "id": "way/410224795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/417579027",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics;oncology;general",
+        "name": "LÖSANTE Çocuk ve Yetişkin Hastanesi",
+        "operator": "LÖSEV",
+        "operator:type": "charitable",
+        "website": "https://www.losante.com.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.719379,
+          39.8327075
+        ]
+      },
+      "id": "way/417579027"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/417670214",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Atatürk Eğitim Ve Araştırma Hastanesi Semt Polikliniği",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.825822,
+          39.9117512
+        ]
+      },
+      "id": "way/417670214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/419244222",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Gazi Üniversitesi Hastanesi",
+        "source": "mapbox",
+        "website": "https://hastane.gazi.edu.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8231193,
+          39.9338421
+        ]
+      },
+      "id": "way/419244222"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422223198",
+        "addr:city": "Çankaya/Ankara",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Medicana Ankara",
+        "website": "https://www.medicanainternational.com/en/international-ankara",
+        "wikimedia_commons": "File:Ankara medicana.JPG",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7996409,
+          39.9101306
+        ]
+      },
+      "id": "way/422223198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/424727157",
+        "amenity": "hospital",
+        "check_date": "2026-05-19",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Gülhane Eğitim ve Araştırma Hastanesi",
+        "operator": "Türkiye Cumhuriyeti Sağlık Bakanlığı",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8459548,
+          39.968838
+        ]
+      },
+      "id": "way/424727157"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/427001430",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8005691,
+          39.9636615
+        ]
+      },
+      "id": "way/427001430"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/436826675",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Zekai Tahir Burak Kadın Sağlığı Eğitim ve Araştırma Hastanesi",
+        "phone": "+90 312 306 50 00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8687683,
+          39.9324175
+        ]
+      },
+      "id": "way/436826675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/439689214",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "33",
+        "addr:neighbourhood": "Yıldızevler Mahallesi",
+        "addr:street": "Şehit Mustafa Doğan Caddesi",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Mim Hastanesi",
+        "phone": "+90 312 911 0101",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8595368,
+          39.8761712
+        ]
+      },
+      "id": "way/439689214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/441138201",
+        "addr:city": "Çankaya/Ankara",
+        "addr:housenumber": "312",
+        "addr:neighbourhood": "Aydinlar Mahallesi",
+        "addr:postcode": "06460",
+        "addr:street": "Dikmen Cad.",
+        "amenity": "hospital",
+        "check_date": "2025-02-03",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "29 Mayıs Hastanesi",
+        "phone": "+90 312 593 29 29",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8345198,
+          39.875679
+        ]
+      },
+      "id": "way/441138201"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/443137380",
+        "addr:city": "Çankaya/Ankara",
+        "addr:street": "761. Sokak",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;orthopaedics;emergency;internal",
+        "name": "Özel 19 Mayıs Hastanesi",
+        "phone": "+90 312 478 2828",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8406413,
+          39.8752724
+        ]
+      },
+      "id": "way/443137380"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/443174229",
+        "addr:housenumber": "13",
+        "addr:street": "Kızılırmak Mahallesi 1450 Sokak No:13",
+        "amenity": "hospital",
+        "building": "hospital",
+        "flats": "6",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Koru Hastaneleri",
+        "name:en": "KORU HOSPITAL",
+        "name:ru": "КОРУ ГОСПИТАЛЬ",
+        "name:tr": "KORU HASTANELERI",
+        "opening_hours": "24/7",
+        "phone": "+90 4446662",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8122209,
+          39.9025758
+        ]
+      },
+      "id": "way/443174229"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/451822397",
+        "addr:city": "Ankara",
+        "addr:district": "Yenimahalle",
+        "addr:housenumber": "5",
+        "addr:neighbourhood": "Varlık",
+        "addr:postcode": "06170",
+        "addr:street": "Halil Sezai Erkut Caddesi",
+        "amenity": "hospital",
+        "contact:facebook": "https://www.facebook.com/etliksehirhastanesitr",
+        "contact:instagram": "https://www.instagram.com/etliksehirhastanesitr/",
+        "contact:twitter": "https://twitter.com/etliksehirhast",
+        "contact:youtube": "https://www.youtube.com/channel/UCi7HbJrZM7a3QIJ5DDj4YVg",
+        "email": "etliksh.iletisim@saglik.gov.tr",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general;oncology;obstetrics;kids;children;orthopaedics",
+        "name": "Ankara Etlik Şehir Hastanesi",
+        "opening_date": "2022-09-28",
+        "opening_hours": "Mo-Su 08:30-12:00,13:00-16:30",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 797 00 00",
+        "source": "Maxar Premium-Luftbilder (Beta)",
+        "website": "https://etliksehir.saglik.gov.tr/",
+        "wikidata": "Q16837359",
+        "wikimedia_commons": "Category:Ankara Etlik City Hospital",
+        "wikipedia": "tr:Ankara Etlik Şehir Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8277855,
+          39.9636744
+        ]
+      },
+      "id": "way/451822397"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452019864",
+        "amenity": "hospital",
+        "building": "yes",
+        "name": "Özel Odak Göz Hastalıkları Merkezi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5794418,
+          39.9736074
+        ]
+      },
+      "id": "way/452019864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455070567",
+        "addr:city": "Sincan/Ankara",
+        "addr:street": "Deniz Sokak",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Başkent Ünv. Hastanesi",
+        "operator": "Başkent Üniversitesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5335266,
+          40.0062535
+        ]
+      },
+      "id": "way/455070567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458424437",
+        "addr:city": "Çankaya/Ankara",
+        "addr:housenumber": "14",
+        "addr:street": "Güneş Sokak",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Hrs Kadın Hastanesi",
+        "phone": "+90 312 457 66 00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8571032,
+          39.8992464
+        ]
+      },
+      "id": "way/458424437"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/461619040",
+        "addr:city": "Çankaya/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Beştepe Devlet Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8153922,
+          39.9295366
+        ]
+      },
+      "id": "way/461619040"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462549230",
+        "addr:neighbourhood": "Topraklık Mah",
+        "addr:street": "Orhun Sokak",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentistry",
+        "name": "Topraklık Ağız ve Diş Sağlığı Merkezi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8726921,
+          39.9202521
+        ]
+      },
+      "id": "way/462549230"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/463832854",
+        "addr:city": "Çankaya/Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Beytepe Murat Erdi Eker Devlet Hastanesi",
+        "phone": "+90 312 464 69 98",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7291569,
+          39.843295
+        ]
+      },
+      "id": "way/463832854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/471122979",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "4",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Yüzüncü Yıl Hastanesi",
+        "name:tr": "Özel 100. yıl Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8102784,
+          39.8919509
+        ]
+      },
+      "id": "way/471122979"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/471124747",
+        "addr:street": "Mevlana Bulavarı",
+        "amenity": "hospital",
+        "check_date": "2024-10-11",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ufuk Üniversitesi Dr. Rıdvan Ege Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8135068,
+          39.9102382
+        ]
+      },
+      "id": "way/471124747"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/471137376",
+        "addr:city": "Ankara",
+        "addr:housenumber": "4",
+        "addr:postcode": "06520",
+        "addr:street": "Mevlana Bulvarı",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Memorial Ankara Hastanesi",
+        "website": "https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/ankara",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8152018,
+          39.9036739
+        ]
+      },
+      "id": "way/471137376"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/475832644",
+        "amenity": "hospital",
+        "check_date": "2025-07-25",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Eryaman Hastanesi",
+        "phone": "+90 4442928",
+        "website": "https://www.eryamanhastanesi.com.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6524364,
+          39.9718079
+        ]
+      },
+      "id": "way/475832644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/504133284",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medical Park Ankara Hastanesi",
+        "operator": "Medical Park",
+        "operator:wikidata": "Q6073312",
+        "operator:wikipedia": "tr:Medical Park",
+        "phone": "+90 444 44 84",
+        "website": "https://www.medicalpark.com.tr",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7094978,
+          39.9665566
+        ]
+      },
+      "id": "way/504133284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/616198180",
+        "addr:city": "Ankara",
+        "addr:district": "Yenimahalle",
+        "addr:neighbourhood": "Serhat",
+        "addr:postcode": "06374",
+        "addr:street": "1325. Sokak",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:colour": "#eecfaf",
+        "healthcare": "rehabilitation",
+        "long_name": "Alkol ve Madde Tedavi Merkezi",
+        "name": "AMATEM",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 395 95 95",
+        "rehabilitation:type": "drug_rehabilitation",
+        "roof:shape": "flat",
+        "website": "https://ankaraeah.saglik.gov.tr/TR,488882/amatem.html",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7630094,
+          39.9885106
+        ]
+      },
+      "id": "way/616198180"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/658968420",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Onkoloji Hastanesi Ahmet Andiçen Kampüsü",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8628162,
+          39.9233035
+        ]
+      },
+      "id": "way/658968420"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/681390751",
+        "addr:city": "Ankara",
+        "addr:district": "Şereflikoçhisar",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Şereflikoçhisar Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 687 1754",
+        "website": "https://sereflikochisardh.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.5284216,
+          38.9548504
+        ]
+      },
+      "id": "way/681390751"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/692050420",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7161555,
+          39.9503244
+        ]
+      },
+      "id": "way/692050420"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/724710677",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "9",
+        "addr:neighbourhood": "Üniversiteler Mahallesi",
+        "addr:postcode": "06800",
+        "addr:street": "1604. Cadde",
+        "amenity": "hospital",
+        "email": "ankarasehir@saglik.gov.tr",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Bilkent Şehir Hastanesi",
+        "phone": "+90 312 552 60 00",
+        "website": "https://ankarasehir.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.757011,
+          39.9007383
+        ]
+      },
+      "id": "way/724710677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/734632212",
+        "addr:housenumber": "6",
+        "addr:street": "Tevfik Kış Caddesi",
+        "amenity": "hospital",
+        "check_date": "2025-07-06",
+        "email": "ankarainfo@acibadem.com.tr",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Acıbadem Ankara Hastanesi",
+        "name:en": "Acibadem Ankara Hospital",
+        "operator": "Acıbadem",
+        "operator:type": "private",
+        "operator:wikidata": "Q19610384",
+        "phone": "+90 312 593 44 44",
+        "website": "https://acibadem.com.tr/hastane/ankara-hastanesi/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8384537,
+          39.847527
+        ]
+      },
+      "id": "way/734632212"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/741582579",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "99/A-B",
+        "addr:neighbourhood": "Güvenevler Mahalles,",
+        "addr:postcode": "06690",
+        "addr:street": "Güvenlik Caddesi",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentistry;dental_clinic;dental_oral_maxillo_facial_surgery;periodontoloji;orthodontics;pedodonti;child_theet;child_dentist;gummy_smile;botox;gülüş_tasarımı;implant",
+        "mobile": "+905406406006",
+        "name": "Özel Klinik 99 Ağız ve Diş Sağlığı Polikliniği",
+        "opening_hours": "Mo-Sa 09:00-19:00",
+        "operator": "Özel Klinik 99 Ağız ve Diş Sağlığı Polikliniği",
+        "operator:type": "business",
+        "website": "https://www.klinik99.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8538197,
+          39.8985816
+        ]
+      },
+      "id": "way/741582579"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/741763006",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "29",
+        "addr:neighbourhood": "Remzi Oğuz Arık Mahallesi",
+        "addr:postcode": "06540",
+        "addr:street": "Şimşek Cd.",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Güven Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8545724,
+          39.9045038
+        ]
+      },
+      "id": "way/741763006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/875361613",
+        "addr:city": "Ankara",
+        "addr:district": "Altındağ",
+        "addr:neighbourhood": "Hacettepe Mahallesi",
+        "addr:postcode": "06230",
+        "addr:street": "Talatpaşa Bulvarı",
+        "amenity": "hospital",
+        "email": "hastane@hacettepe.edu.tr",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Hacettepe Üniversitesi Hastanesi",
+        "operator": "Hacettepe Üniversitesi",
+        "phone": "+90 312 305 50 00",
+        "url": "http://www.hastane.hacettepe.edu.tr",
+        "website": "https://www.hastane.hacettepe.edu.tr/index.php",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8639524,
+          39.9312815
+        ]
+      },
+      "id": "way/875361613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/885940518",
+        "addr:city": "Ankara",
+        "addr:district": "Kızılcahamam",
+        "addr:housenumber": "1",
+        "addr:neighbourhood": "İsmetpaşa Mahallesi",
+        "addr:postcode": "06890",
+        "addr:street": "Akyüzler Caddesi",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Kızılcahamam Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6536251,
+          40.4766323
+        ]
+      },
+      "id": "way/885940518"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/897121001",
+        "addr:city": "Ankara",
+        "addr:district": "Yenimahalle",
+        "addr:housenumber": "No:17",
+        "addr:neighbourhood": "Beştepe Mah.",
+        "addr:postcode": "06378",
+        "addr:street": "17. Sokak",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "family_medicine",
+        "name": "Beştepe Aile Sağlığı Merkezi",
+        "operator": "ASM",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8059329,
+          39.9225984
+        ]
+      },
+      "id": "way/897121001"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/989309479",
+        "addr:city": "Ankara",
+        "addr:district": "Polatlı",
+        "addr:neighbourhood": "Karapınar, Eskişehir yolu üzeri Abdülaziz Cad. No:2, 06900",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Polatlı Duatepe İlçe Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "operator:wikipedia": "tr:Türkiye Cumhuriyeti Sağlık Bakanlığı",
+        "phone": "+90 312 630 30 30",
+        "website": "https://polatliduatepedh.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1671754,
+          39.5886472
+        ]
+      },
+      "id": "way/989309479"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1005231512",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Pursaklar Devlet Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8940968,
+          40.049532
+        ]
+      },
+      "id": "way/1005231512"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1057734064",
+        "addr:city": "Ankara",
+        "addr:district": "Sincan",
+        "addr:housenumber": "2/A",
+        "addr:neighbourhood": "Gökçek",
+        "addr:street": "250. Cadde",
+        "alt_name": "SBÜ Sincan Eğitim ve Araştırma Hastanesi",
+        "amenity": "hospital",
+        "beds": "525",
+        "contact:facebook": "https://www.facebook.com/profile.php?id=100015860920562",
+        "contact:instagram": "https://www.instagram.com/sincaneah/",
+        "contact:twitter": "https://twitter.com/SincanEAH",
+        "contact:youtube": "https://www.youtube.com/@SincanEah",
+        "emergency": "yes",
+        "fax": "+90 312 273 51 51",
+        "healthcare": "hospital",
+        "name": "Sincan Eğitim ve Araştırma Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "phone": "+90 312 272 62 40",
+        "website": "https://sincaneah.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5723763,
+          39.9823985
+        ]
+      },
+      "id": "way/1057734064"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1099315325",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Yüksek Güvenlikli Adli Psikiyatri Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7635992,
+          39.9028354
+        ]
+      },
+      "id": "way/1099315325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1099317629",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medikal Gözlem Kliniği",
+        "operator": "Ankara Bilkent Şehir Hastanesi",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.753625,
+          39.8962236
+        ]
+      },
+      "id": "way/1099317629"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1111722167",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Yeni Batı 2 Aile Sağlığı Merkezi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6599008,
+          39.9832711
+        ]
+      },
+      "id": "way/1111722167"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1126118499",
+        "amenity": "hospital",
+        "building": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Gazi Üniversitesi Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6652824,
+          39.8708164
+        ]
+      },
+      "id": "way/1126118499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1190327294",
+        "addr:city": "Ankara",
+        "addr:street": "Atatürk Caddesi",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "VM Medical Park Keçiören Hastanesi",
+        "operator": "Medical Park",
+        "operator:type": "private",
+        "operator:wikidata": "Q6073312",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8678498,
+          39.9753784
+        ]
+      },
+      "id": "way/1190327294"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1230510580",
+        "addr:city": "Ankara",
+        "addr:district": "Polatlı",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Polatlı Can Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1497531,
+          39.5788237
+        ]
+      },
+      "id": "way/1230510580"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1232848835",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Fizik Tedavi ve Rehabilitasyon Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7622257,
+          39.8991791
+        ]
+      },
+      "id": "way/1232848835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1236102568",
+        "addr:city": "Ankara",
+        "addr:district": "Akyurt",
+        "addr:neighbourhood": "Yeşiltepe Mahallesi",
+        "addr:postcode": "06750",
+        "addr:street": "Mezbahane Caddesi",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Akyurt Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0828341,
+          40.1352682
+        ]
+      },
+      "id": "way/1236102568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1236102569",
+        "addr:city": "Ankara",
+        "addr:district": "Akyurt",
+        "addr:neighbourhood": "Yeşiltepe Mahallesi",
+        "addr:postcode": "06750",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Akyurt Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0826862,
+          40.1353093
+        ]
+      },
+      "id": "way/1236102569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1262809083",
+        "addr:city": "Ankara",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ankara Eğitim ve Araştırma Hastanesi Hüseyingazi Semt Polikliniği",
+        "operator": "Sağlık Bakanlığı",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9618981,
+          39.9684373
+        ]
+      },
+      "id": "way/1262809083"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1282374141",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Tepebaşı Ağız ve Diş Sağlığı Eğitim Araştırma Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8650568,
+          39.9846417
+        ]
+      },
+      "id": "way/1282374141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1303299842",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "erdoğan şahinoğlu asm",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "public",
+        "operator:wikidata": "Q4294365",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8002666,
+          39.8799432
+        ]
+      },
+      "id": "way/1303299842"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1304649689",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dentistry",
+        "name": "T.C Sağlık Bakanlığı (Pursaklar Ağız ve Diş Sağlığı Merkezi)",
+        "not:operator:wikidata": "Q4294365",
+        "operator": "T.C Sağlık Bakanlığı",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9096653,
+          40.0461277
+        ]
+      },
+      "id": "way/1304649689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1380835762",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6986256,
+          39.885496
+        ]
+      },
+      "id": "way/1380835762"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1381506284",
+        "addr:city": "Ankara",
+        "addr:district": "Güdül",
+        "addr:housenumber": "8",
+        "addr:neighbourhood": "Emirler Mahallesi",
+        "addr:postcode": "06840",
+        "addr:street": "Sağlık Sokağı",
+        "alt_name": "Güdül İlçe Entegre Devlet Hastanesi",
+        "amenity": "hospital",
+        "email": "ankara.guduldh@saglik.gov.tr",
+        "fax": "+90 312 728 02 37",
+        "healthcare": "hospital",
+        "healthcare:speciality": "orthodontics;general",
+        "mobile": "+90 312 728 02 09",
+        "name": "Güdül İlçe Devlet Hastanesi",
+        "not:operator:wikidata": "Q4294365",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2462273,
+          40.2074056
+        ]
+      },
+      "id": "way/1381506284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1445758106",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "vascular_surgery",
+        "name": "Ankara Üniversitesi Tıp Fakültesi Kalp Merkezi",
+        "operator": "Ankara Üniversitesi",
+        "operator:type": "university",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8824768,
+          39.9350483
+        ]
+      },
+      "id": "way/1445758106"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1455284567",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Mamak Devlet Hastanesi",
+        "name:ru": "Государственная больница Мамак",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365",
+        "website": "https://mamakdh.saglik.gov.tr/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9552842,
+          39.914002
+        ]
+      },
+      "id": "way/1455284567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1475647949",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:housenumber": "111",
+        "addr:neighbourhood": "Kazım Özalp Mahallesi",
+        "addr:postcode": "06700",
+        "addr:street": "Reşit Galip Caddesi",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Petcode Hayvan Hastanesi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8700821,
+          39.8901927
+        ]
+      },
+      "id": "way/1475647949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2351477764",
+        "amenity": "hospital",
+        "name": "Nurlu Göz Hastanesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5667538,
+          39.9595395
+        ]
+      },
+      "id": "node/2351477764"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4191717260",
+        "addr:city": "Mamak/Ankara",
+        "amenity": "hospital",
+        "name": "Hüseyingazi Semt Polikliniği"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9550957,
+          39.96468
+        ]
+      },
+      "id": "node/4191717260"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4230329694",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ankara Numune Hastanesi Siteler"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8953316,
+          39.9572683
+        ]
+      },
+      "id": "node/4230329694"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4333122824",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel Koru Kavaklıdere Hastanesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8635098,
+          39.9064721
+        ]
+      },
+      "id": "node/4333122824"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4406513697",
+        "addr:neighbourhood": "Aşağı Öveçler",
+        "addr:street": "1332. Sokak",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "surgery;orthopaedics",
+        "name": "Özel Ankara Cerrahi Tıp Merkezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8263122,
+          39.8924972
+        ]
+      },
+      "id": "node/4406513697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4592508771",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7189293,
+          39.9446624
+        ]
+      },
+      "id": "node/4592508771"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4592511551",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7186639,
+          39.9446434
+        ]
+      },
+      "id": "node/4592511551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4592511643",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7191346,
+          39.9446434
+        ]
+      },
+      "id": "node/4592511643"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5065584156",
+        "addr:street": "1920. Cd(10. Cd.)",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medisun Hastanesi",
+        "name:en": "Medisun Hospital",
+        "phone": "+90 312 444 76 00",
+        "website": "https://medisunhastanesi.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7105063,
+          39.8908191
+        ]
+      },
+      "id": "node/5065584156"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6908189886",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "A LIFE HOSPİTAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6281702,
+          39.9537617
+        ]
+      },
+      "id": "node/6908189886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8147891777",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hacettepe Üniversitesi Hastaneleri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8624088,
+          39.9306877
+        ]
+      },
+      "id": "node/8147891777"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077457875",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology",
+        "name": "Kadın Doğum Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8294212,
+          39.9629747
+        ]
+      },
+      "id": "node/10077457875"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077457877",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "neurology;orthopaedics",
+        "name": "Ortopedi ve Nöroloji Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8314799,
+          39.9658986
+        ]
+      },
+      "id": "node/10077457877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077457878",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Göğüs, Kalp ve Damar Hastalıkları Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8306779,
+          39.9671983
+        ]
+      },
+      "id": "node/10077457878"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077457879",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Genel Hastane",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8324801,
+          39.9638523
+        ]
+      },
+      "id": "node/10077457879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077457880",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "oncology",
+        "name": "Onkoloji Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8302516,
+          39.961656
+        ]
+      },
+      "id": "node/10077457880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10077470611",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology;paediatrics",
+        "name": "Kadın Doğum Ve Çocuk Acil",
+        "opening_hours": "24/7",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8290487,
+          39.9640568
+        ]
+      },
+      "id": "node/10077470611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10080058032",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Çocuk Hemodiyaliz",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8290858,
+          39.9656233
+        ]
+      },
+      "id": "node/10080058032"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10159201121",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hemodiyaliz",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8321434,
+          39.9641333
+        ]
+      },
+      "id": "node/10159201121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10235939073",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Tıbbi Gözlem Kliniği",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8267915,
+          39.9597723
+        ]
+      },
+      "id": "node/10235939073"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10245508803",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics",
+        "name": "Çocuk Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8284088,
+          39.9649757
+        ]
+      },
+      "id": "node/10245508803"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10304290231",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "Psikiyatri Kliniği",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8239916,
+          39.9612455
+        ]
+      },
+      "id": "node/10304290231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12019690869",
+        "amenity": "hospital",
+        "name": "Ankara Bilkent Şehir Hastanesi Radyasyon Onkolojisi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7575882,
+          39.8984326
+        ]
+      },
+      "id": "node/12019690869"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12067916822",
+        "addr:city": "Çankaya/Ankara",
+        "addr:district": "Çiğdem Mahallesi",
+        "addr:neighbourhood": "Çiğdem Mahallesi",
+        "addr:postcode": "06530",
+        "addr:street": "1572. Sokak",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Erdoğan Şahinoğlu A. S. M",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8002567,
+          39.8799317
+        ]
+      },
+      "id": "node/12067916822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13527219507",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Lider Tıp Merkezi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6121224,
+          39.950289
+        ]
+      },
+      "id": "node/13527219507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13888293972",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "operator": "Sağlık Bakanlığı",
+        "operator:type": "government",
+        "operator:wikidata": "Q4294365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8619076,
+          39.9881226
+        ]
+      },
+      "id": "node/13888293972"
+    }
+  ]
+}
