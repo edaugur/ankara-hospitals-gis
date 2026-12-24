@@ -35,22 +35,22 @@ This project presents a GIS-based spatial analysis and visualization of hospital
 ## Project Screenshots
 
 ### 1. Project Overview
-![Screenshot 1](1.png)
+![Screenshot 1](1.PNG)
 
 ### 2. Spatial Data
-![Screenshot 2](2.png)
+![Screenshot 2](2.PNG)
 
 ### 3. Attribute Data
-![Screenshot 3](3.png)
+![Screenshot 3](3.PNG)
 
 ### 4. PostGIS Database
-![Screenshot 4](4.png)
+![Screenshot 4](4.PNG)
 
 ### 5. Spatial Analysis
-![Screenshot 5](5.png)
+![Screenshot 5](5.PNG)
 
 ### 6. Final Visualization
-![Screenshot 6](6.png)
+![Screenshot 6](6.PNG)
 
 ## Author
 **Eda Ugur**
